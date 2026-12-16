@@ -3,4 +3,4 @@ uvicorn
 google-genai
 python-dotenv
 pillow
-python-multipart451
+python-multipart
