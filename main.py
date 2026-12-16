@@ -30,7 +30,7 @@ SYSTEM_PROMPT = """
 3. Учитывай выбранный режим обучения и предыдущие сообщения в диалоге.
 """
 
-MODELS_TO_TRY = ["gemini-3.5-flash-lite", "gemini-2.5-flash", "gemini-2.5-flash-lite"]
+MODELS_TO_TRY = ["gemini-3.5-flash-lite", "gemini-3.5-flash-lite", "gemini-3.5-flash-lite-lite"]
 
 def generate_with_fallback(contents, system_instruction=None, json_mode=False):
     last_error = None
